@@ -1,0 +1,17 @@
+Proprietary License - Interstellar Dosser
+
+1. OWNERSHIP
+This software, including all source code, binaries, assets, and documentation, is the exclusive property of Interstellar technologies.
+
+2. PERMITTED USE
+You are granted a limited, non-exclusive, non-transferable license to run and use this software for personal, non-commercial purposes only.
+
+3. RESTRICTIONS
+You may NOT:
+  a) Modify, alter, or create derivative works based on this software.
+  b) Redistribute, publish, sublicense, or sell this software or any part of it.
+  c) Claim this software, or any modified version, as your own project.
+  d) Reverse engineer, decompile, or disassemble the software.
+
+4. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
